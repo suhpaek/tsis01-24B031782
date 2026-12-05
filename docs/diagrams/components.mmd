@@ -1,0 +1,10 @@
+graph TD
+  Site[Next.js portfolio] --> Locale[Locale routes]
+  Locale --> Shell[Shared shell]
+  Shell --> Nav[Navigation and language switch]
+  Shell --> Sections[Content sections]
+  Shell --> Form[Contact form]
+  Locale --> Dict[kk ru en dictionaries]
+  Form --> API[Contact API]
+  API --> Env[Render secrets]
+  API --> Telegram[Telegram Bot API]

@@ -1,0 +1,18 @@
+{
+  "student_id": "24B031782",
+  "full_name": "Zhenissova Aruzhan",
+  "group": "Thu, 14 - 17",
+  "site_url": "https://aruzhan-zhenissova.onrender.com",
+  "repo_url": "https://github.com/suhpaek/tsis01-24B031782",
+  "release_tag": "v1.0",
+  "vibe_platform": "OpenAI Codex",
+  "vibe_project_url": "https://github.com/suhpaek/tsis01-24B031782",
+  "languages": ["kk", "ru", "en"],
+  "has_auth": false,
+  "known_limitations": [
+    "The configured Render URL has not been independently checked for live availability in this session.",
+    "Telegram contact delivery requires private Render environment variables and live verification.",
+    "A browser viewport review and manual review by another person are pending.",
+    "Kazakh and Russian wording should be reviewed by fluent readers before launch."
+  ]
+}

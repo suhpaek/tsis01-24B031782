@@ -1,0 +1,28 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Show an approved introduction and Information Systems focus,high,1
+FR-02,FR,,Present KBTU and BSc in Information Systems without transcript data,high,1
+FR-03,FR,,Present selected completed courses without grades,high,1
+FR-04,FR,,Present approved work experience projects and skills with safe links,high,1
+FR-05,FR,,Present approved interests activities and future goal,high,1
+FR-06,FR,,Provide complete essential content in Kazakh Russian and English,high,2
+FR-07,FR,,Allow language switching and update html lang,high,2
+FR-08,FR,,Provide privacy statement and safe contact route,high,2
+FR-09,FR,,Provide accessible responsive navigation,high,1
+NFR-01,NFR,,No horizontal scrolling at 375px and responsive desktop layout,high,1
+NFR-02,NFR,,Semantic accessible keyboard-operable interface with focus and alt text,high,1
+NFR-03,NFR,,UTF-8 correct language metadata and meaningful page title,high,2
+NFR-04,NFR,,Keep private data and secrets out of public source and Git history,high,1
+NFR-05,NFR,,Optimize assets and dependencies for mobile performance,medium,2
+NFR-06,NFR,,Maintainable content separation and documented setup,medium,1
+US-01,US,FR-01,As a visitor I want an accurate introduction so I know whose portfolio I am viewing,high,1
+AC-01,AC,US-01,"Given the home page, When it loads, Then it shows approved facts only and a meaningful title",high,1
+US-02,US,FR-02,As a visitor I want to understand Aruzhan's education,high,1
+AC-02,AC,US-02,"Given the education section, When I read it, Then it names KBTU and Information Systems without grades or transcript",high,1
+US-03,US,FR-03,As a visitor I want to browse completed subjects,high,1
+AC-03,AC,US-03,"Given a course is listed, When I read it, Then the title is accurate and no grade appears",high,1
+US-04,US,FR-04,As a visitor I want to evaluate projects and work,high,1
+AC-04,AC,US-04,"Given a project is shown, When I follow its link, Then it opens the intended safe public resource",high,1
+US-05,US,FR-06;FR-07,As a visitor I want to read in my preferred language,high,2
+AC-05,AC,US-05,"Given any page, When I select KK RU or EN, Then essential content is translated and html lang is updated",high,2
+US-06,US,FR-08,As a visitor I want a safe contact method,high,2
+AC-06,AC,US-06,"Given valid contact details, When I submit the form, Then server delivery occurs only if configured; otherwise a clear unavailable response appears",high,2

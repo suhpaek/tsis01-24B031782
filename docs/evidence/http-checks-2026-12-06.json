@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-06",
+  "environment": "Local production server; Telegram secrets absent",
+  "checks": [
+    {
+      "name": "Root redirect",
+      "result": "PASS",
+      "actual": "307 /en"
+    },
+    {
+      "name": "en route",
+      "result": "PASS",
+      "actual": "200"
+    },
+    {
+      "name": "en document language",
+      "result": "PASS",
+      "actual": "en"
+    },
+    {
+      "name": "ru route",
+      "result": "PASS",
+      "actual": "200"
+    },
+    {
+      "name": "ru document language",
+      "result": "PASS",
+      "actual": "ru"
+    },
+    {
+      "name": "kk route",
+      "result": "PASS",
+      "actual": "200"
+    },
+    {
+      "name": "kk document language",
+      "result": "PASS",
+      "actual": "kk"
+    },
+    {
+      "name": "Required sections",
+      "result": "PASS",
+      "actual": "intro,education,subjects,activities,projects,plans,contact,privacy"
+    },
+    {
+      "name": "Language test IDs",
+      "result": "PASS",
+      "actual": "kk ru en"
+    },
+    {
+      "name": "Meaningful title",
+      "result": "PASS",
+      "actual": "title element"
+    },
+    {
+      "name": "No transcript grades/GPA",
+      "result": "PASS",
+      "actual": "grade tokens absent"
+    },
+    {
+      "name": "No phone/high-school disclosure",
+      "result": "PASS",
+      "actual": "private strings absent"
+    },
+    {
+      "name": "Selected courses visible",
+      "result": "PASS",
+      "actual": "course list present"
+    },
+    {
+      "name": "Project link present",
+      "result": "PASS",
+      "actual": "Slice GitHub URL present"
+    },
+    {
+      "name": "Portrait collage markup",
+      "result": "PASS",
+      "actual": "three masked portrait image elements"
+    },
+    {
+      "name": "Portrait images have alt text",
+      "result": "PASS",
+      "actual": "all three images have localized alt"
+    },
+    {
+      "name": "No unlabeled img",
+      "result": "PASS",
+      "actual": "img alt scan clear"
+    },
+    {
+      "name": "ru translated text",
+      "result": "PASS",
+      "actual": "\u0421\u0442\u0443\u0434\u0435\u043d\u0442\u043a\u0430"
+    },
+    {
+      "name": "kk translated text",
+      "result": "PASS",
+      "actual": "\u0410\u049b\u043f\u0430\u0440\u0430\u0442\u0442\u044b\u049b \u0436\u04af\u0439\u0435\u043b\u0435\u0440"
+    },
+    {
+      "name": "en translated text",
+      "result": "PASS",
+      "actual": "Information Systems"
+    },
+    {
+      "name": "Unknown locale rejected",
+      "result": "PASS",
+      "actual": "404"
+    },
+    {
+      "name": "Malformed contact rejected",
+      "result": "PASS",
+      "actual": "400"
+    },
+    {
+      "name": "Non-object contact payload rejected",
+      "result": "PASS",
+      "actual": "400 expected"
+    },
+    {
+      "name": "Invalid email rejected",
+      "result": "PASS",
+      "actual": "400 expected"
+    },
+    {
+      "name": "Missing Telegram config safe",
+      "result": "PASS",
+      "actual": "503 expected"
+    },
+    {
+      "name": "Honeypot no-op",
+      "result": "PASS",
+      "actual": "200 expected"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+sequenceDiagram
+    actor Visitor
+    participant UI as Portfolio UI
+    participant API as Contact API
+    participant Telegram
+    Visitor->>UI: Select locale
+    UI-->>Visitor: Localized route and document lang
+    Visitor->>UI: Submit contact message
+    UI->>API: POST fields
+    API->>API: Validate and check configuration
+    alt Configured
+      API->>Telegram: Deliver via server token
+      Telegram-->>API: Result
+      API-->>UI: Success or error
+    else Not configured
+      API-->>UI: Unavailable response
+    end

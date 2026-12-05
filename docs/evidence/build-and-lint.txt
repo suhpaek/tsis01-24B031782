@@ -1,0 +1,60 @@
+$ bun run lint
+Exit code: 0
+STDOUT:
+
+STDERR:
+$ eslint
+
+
+$ bun run build
+Exit code: 0
+STDOUT:
+▲ Next.js 16.5.0 (Turbopack)
+✓ Running next.config.ts took 31ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 893ms
+  Running TypeScript ...
+  Finished TypeScript in 1556ms ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/6) ...
+  Generating static pages using 7 workers (1/6) 
+  Generating static pages using 7 workers (2/6) 
+  Generating static pages using 7 workers (4/6) 
+✓ Generating static pages using 7 workers (6/6) in 157ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ƒ /_not-found
+├ ƒ /[locale]
+├ ƒ /api/contact
+└ ○ /icon.svg
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+STDERR:
+$ next build
+
+
+
+Final recheck after adding and ordering the student portrait assets (2026-12-06)
+$ bun run lint
+$ eslint
+Exit code: 0
+
+$ bun run build (sandbox attempt)
+$ next build
+Compiled successfully; TypeScript worker startup failed with spawn EPERM.
+Exit code: 1
+
+$ bun run build (approved worker startup retry)
+$ next build
+Compiled successfully; TypeScript completed; static pages generated; production build completed.
+Exit code: 0
+Routes: /, /_not-found, /[locale], /api/contact, /icon.svg

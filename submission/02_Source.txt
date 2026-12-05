@@ -1,0 +1,5 @@
+Repository: https://github.com/suhpaek/tsis01-24B031782
+Vibe-coding platform: OpenAI Codex
+Vibe project URL: https://github.com/suhpaek/tsis01-24B031782
+Website stack: Next.js, Tailwind CSS, Bun
+Deployment target: Render (student deployment pending)
